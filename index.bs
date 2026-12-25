@@ -237,7 +237,7 @@ A mesh object, |result|, created in such way is said to <dfn>correspond to</dfn>
 In order to <dfn>update mesh object</dfn> |mesh| from a [=native mesh object=] |native mesh| and {{XRFrame}} |frame|, the user agent MUST run the following steps:
     1. Set |mesh|'s [=XRMesh/frame=] to |frame|.
     1. Set |mesh|'s {{XRMesh/vertices}} to the new array of vertices representing |native mesh|'s vertices, performing all necessary conversions to account for differences in native mesh representation.
-    1. Set |mesh|'s {{XRMesh/indices}} to the new array of indices representing |native mesh|'s vertices, performing all necessary conversions to account for differences in native mesh representation.
+    1. Set |mesh|'s {{XRMesh/indices}} to the new array of indices representing |native mesh|'s indices, performing all necessary conversions to account for differences in native mesh representation.
     1. If desired, reduce the level of detail of the |mesh|'s {{XRMesh/vertices}} and {{XRMesh/indices}} as described in [[#privacy-security]].
     1. Set |mesh|'s {{XRMesh/lastChangedTime}} to [=XRFrame/time=].
 </div>
